@@ -1,0 +1,21 @@
+# Virtual environment
+bioenv/
+
+# Data files (too large for git)
+data/raw/*.gz
+data/raw/*.csv
+data/processed/*.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
